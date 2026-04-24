@@ -1,0 +1,262 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Georgia;
+}
+
+header ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #507255;
+}
+
+header ul a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+header ul a:hover{
+    text-decoration: underline;
+}
+
+.card{
+    border: 2px solid #507255;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card:hover{
+    background-color: #E7F1E8;
+}
+
+.line-1{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.line-1 a{
+    color: black;
+    text-decoration: none;
+}
+
+.line-1 a:hover{
+    color: #507255;
+    text-decoration: underline;
+}
+
+.line-2{
+    display: flex;
+    justify-content: space-between;
+}
+
+.form{
+    border: 2px solid #507255;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: Georgia;
+}
+
+.form input select{
+    border: 2px solid #507255;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+    font-family: Georgia;
+}
+
+.form button{
+    background-color: #507255;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    font-family: Georgia;
+}
+
+.button{
+    background-color: #507255;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+}
+
+.alert-success{
+    background-color: #50ed68;
+    box-shadow: 0 0 10px 0 rgba(44, 255, 11, 0.5);
+    width: 30%;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    font-family: Georgia;
+    font-size: 20px;
+    text-align: center;
+    display: inline-block;
+}
+
+.alert-danger{
+    background-color: #ed5050;
+    box-shadow: 0 0 10px 0 rgba(255, 11, 11, 0.5);
+    width: 30%;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    font-family: Georgia;
+    font-size: 20px;
+    text-align: center;
+    display: inline-block;
+}
+
+/* Шапка: информация о пользователе */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #507255;
+}
+
+header ul {
+    flex: 1;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-right: 20px;
+    color: white;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.user-info em {
+    font-style: normal;
+    opacity: 0.8;
+}
+
+.btn-logout {
+    background-color: white;
+    color: #507255;
+    padding: 6px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.btn-logout:hover {
+    background-color: #E7F1E8;
+}
+
+/* Таблица пользователей */
+.users-table {
+    width: 95%;
+    margin: 16px auto;
+    border-collapse: collapse;
+    font-family: Georgia;
+}
+
+.users-table th, .users-table td {
+    border: 1px solid #507255;
+    padding: 10px 14px;
+    text-align: left;
+}
+
+.users-table th {
+    background-color: #507255;
+    color: white;
+    font-size: 16px;
+}
+
+.users-table tr:nth-child(even) {
+    background-color: #E7F1E8;
+}
+
+.users-table tr:hover {
+    background-color: #d0e8d2;
+}
+
+/* Страница входа */
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f8f4;
+}
+
+.login-card {
+    background: white;
+    border: 2px solid #507255;
+    border-radius: 14px;
+    padding: 40px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    min-width: 320px;
+}
+
+.login-card h2 {
+    margin: 0 0 8px;
+    color: #507255;
+}
+
+.form-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-group label {
+    font-size: 15px;
+    color: #333;
+}
+
+.form-group input {
+    border: 2px solid #507255;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-family: Georgia;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.field-error {
+    color: #c0392b;
+    font-size: 13px;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #507255;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    font-family: Georgia;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+.btn-submit:hover {
+    background-color: #3d5940;
+}

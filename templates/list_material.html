@@ -1,0 +1,25 @@
+{% extends 'flatpages/default.html' %}
+
+{% block title %}
+    <title>Список материалов</title>
+{% endblock %}
+
+{% block content %}
+    <h1>Список материалов</h1>
+    {% for material in materials%}
+        <div class="card">
+            <div class="line-1">
+                <p><a href="{% url 'material_update' material.id%}">{{ material.type.type_material }} | {{ material.name_material }}</a></p>
+            </div>
+            <div class="line-2">
+                <p>Минимальное количество: {{ material.min_qty }} {{ material.unit }}</p>
+                <p><b>Требуемое количество: {{ material.total_qty }} {{ material.unit }}</b></p>
+            </div>
+            <div class="line-3">
+                <p>Количество на складе: {{ material.qty_werehouse }} {{ material.unit }}</p>
+                <p>Цена: {{ material.price_unit }} p / Единица измерения: {{ material.unit }}</p>
+            </div>
+            <a class="button" href="{% url 'product_list' material.id %}">Список продуктов</a>
+        </div>
+    {% endfor%}
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends 'flatpages/default.html' %}
+
+{% block title %}
+<title>Добавление материала</title>
+{% endblock %}
+
+{% block content %}
+    <h1>Добавление материала</h1>
+    <form class="form" method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Добавить</button>
+    </form>
+    <a class="button" href="{% url 'material_list' %}">Назад</a>
+{% endblock %}

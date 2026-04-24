@@ -1,0 +1,18 @@
+{% extends 'flatpages/default.html' %}
+
+{% block title %}
+    <title>Список продуктов</title>
+{% endblock %}
+
+{% block content %}
+    <h1>Список продуктов</h1>
+    {% for product in products %}
+        <div class="card">
+            <div class="line-1">
+                <p>{{ product.product.name_product }}</p>
+                <p>Количество: {{ product.qty_material_product }} {{ product.material.unit }}</p>
+            </div>
+        </div>
+    {% endfor %}
+    <a class="button" href="{% url 'material_list' %}">Назад</a>
+{% endblock %}
